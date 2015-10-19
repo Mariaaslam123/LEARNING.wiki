@@ -60,7 +60,9 @@ SQL database are primarily called as relational database,whereas NO SQL database
 
 SQL performance is high.SQL reliability is high and NO SQL reliability is low.data processing is slow in SQL and data processing is fast in NO SQL.
 
-SQL database are predefined scheme and  NO SQL are dynamic scheme for unstructured data.         
+SQL database are predefined scheme and  NO SQL are dynamic scheme for unstructured data.
+
+SQL database examples: MySQL, Oracle, Sqlite, Postgres and MS-SQL.NO SQL database examples: Mongodb, Bigtable, Radis, RavenDB, cassandra.          
 
     
 
